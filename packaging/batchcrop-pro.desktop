@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=BatchCrop Pro
+Comment=Professional batch image cropping
+Exec=batchcrop-pro
+Icon=batchcrop-pro
+Terminal=false
+Categories=Graphics;Photography;
+Keywords=crop;image;batch;photo;resize;
+MimeType=image/jpeg;image/png;image/webp;image/bmp;image/tiff;
+StartupWMClass=BatchCrop Pro

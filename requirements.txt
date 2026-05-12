@@ -1,0 +1,16 @@
+# BatchCrop Pro – Python dependencies
+# Install with: pip install -r requirements.txt
+
+# GUI framework
+PyQt6>=6.4.0
+
+# Image processing
+Pillow>=10.0.0
+
+# CLI
+click>=8.1.0
+
+# Optional: smart crop (face detection), OpenCV
+# Uncomment to enable AI features:
+# opencv-python>=4.8.0
+# numpy>=1.24.0
